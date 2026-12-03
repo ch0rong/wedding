@@ -1,5 +1,5 @@
-import { CONFIG } from '../config.js?v=202612031424';
-import { loadScript } from './dom.js?v=202612031424';
+import { CONFIG } from '../config.js?v=202612031432';
+import { loadScript } from './dom.js?v=202612031432';
 
 const KAKAO_SDK = 'https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js';
 
