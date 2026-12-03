@@ -6,8 +6,8 @@
  *
  * CONFIG.appsScriptUrl이 비어 있으면 mock(localStorage)으로 동작한다.
  */
-import { gasGet, gasPost, hasAppsScript } from './appsScript.js?v=202612031432';
-import { mockApi } from './mock.js?v=202612031432';
+import { gasGet, gasPost, hasAppsScript } from './appsScript.js?v=202612031443';
+import { mockApi } from './mock.js?v=202612031443';
 
 export const isGuestbookDemo = !hasAppsScript;
 

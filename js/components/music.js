@@ -1,5 +1,5 @@
-import { CONFIG } from '../config.js?v=202612031432';
-import { escapeHtml, toast } from '../utils/dom.js?v=202612031432';
+import { CONFIG } from '../config.js?v=202612031443';
+import { escapeHtml, toast } from '../utils/dom.js?v=202612031443';
 
 // 브라우저가 "사용자 동작"으로 인정해 재생을 허용하는 이벤트들
 const ACTIVATION_EVENTS = ['pointerup', 'touchend', 'click', 'keydown'];
