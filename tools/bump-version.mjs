@@ -35,4 +35,8 @@ for (const file of jsFiles(join(root, 'js'))) {
 const ASSET = /((?:src|href)=")((?:js\/app\.js)|(?:css\/style\.css))(\?v=[^"]*)?(")/g;
 rewrite(join(root, 'index.html'), ASSET, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
 
+// 3) config.js의 배경음악 파일
+const MUSIC = /(['"])(assets\/music\/[^'"?]+\.mp3)(\?v=[^'"]*)?(['"])/g;
+rewrite(join(root, 'js', 'config.js'), MUSIC, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
+
 console.log(`version → ${version}`);
