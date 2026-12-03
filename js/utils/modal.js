@@ -1,4 +1,4 @@
-import { escapeHtml } from './dom.js?v=202612031443';
+import { escapeHtml } from './dom.js?v=202612031455';
 
 /**
  * 간단한 확인용 모달.

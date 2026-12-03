@@ -116,8 +116,8 @@ export const CONFIG = {
   // 배경음악: 들어올 때마다 이 중 하나를 무작위로 재생. 우측 상단 ♪ 버튼에서 직접 고를 수도 있음
   music: {
     tracks: [
-      { title: '음악 1', src: 'assets/music/bgm.mp3?v=202612031443' },
-      { title: '음악 2', src: 'assets/music/bgm2.mp3?v=202612031443' },
+      { title: '음악 1', src: 'assets/music/bgm.mp3?v=202612031455' },
+      { title: '음악 2', src: 'assets/music/bgm2.mp3?v=202612031455' },
     ],
     volume: 0.4,
   },

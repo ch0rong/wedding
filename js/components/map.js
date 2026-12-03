@@ -1,6 +1,6 @@
-import { CONFIG } from '../config.js?v=202612031443';
-import { copyText, escapeHtml, isIOS, isMobile, loadScript, toast } from '../utils/dom.js?v=202612031443';
-import { loadKakao } from '../utils/kakao.js?v=202612031443';
+import { CONFIG } from '../config.js?v=202612031455';
+import { copyText, escapeHtml, isIOS, isMobile, loadScript, toast } from '../utils/dom.js?v=202612031455';
+import { loadKakao } from '../utils/kakao.js?v=202612031455';
 
 const STORE = {
   tmap: isIOS ? 'https://apps.apple.com/kr/app/id431589174' : 'https://play.google.com/store/apps/details?id=com.skt.tmap.ku',

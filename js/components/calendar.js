@@ -1,6 +1,6 @@
-import { CONFIG } from '../config.js?v=202612031443';
-import { escapeHtml } from '../utils/dom.js?v=202612031443';
-import { WEEKDAYS, dayDiffKST, timeKo, weekdayOf, weddingInstant } from '../utils/date.js?v=202612031443';
+import { CONFIG } from '../config.js?v=202612031455';
+import { escapeHtml } from '../utils/dom.js?v=202612031455';
+import { WEEKDAYS, dayDiffKST, timeKo, weekdayOf, weddingInstant } from '../utils/date.js?v=202612031455';
 
 function gridHtml() {
   const { year, month, day } = CONFIG.wedding;

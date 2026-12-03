@@ -1,6 +1,6 @@
-import { CONFIG } from '../config.js?v=202612031443';
-import { copyText, escapeHtml } from '../utils/dom.js?v=202612031443';
-import { loadKakao } from '../utils/kakao.js?v=202612031443';
+import { CONFIG } from '../config.js?v=202612031455';
+import { copyText, escapeHtml } from '../utils/dom.js?v=202612031455';
+import { loadKakao } from '../utils/kakao.js?v=202612031455';
 
 /** 공유 링크에서 #해시는 빼고, 계좌용 ?key= 는 유지 */
 const shareUrl = () => location.href.split('#')[0];
