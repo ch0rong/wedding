@@ -107,7 +107,7 @@ export const CONFIG = {
   share: {
     title: '서태평 ♥ 박규민 결혼합니다',
     description: '2027년 1월 16일 토요일 오후 1시 10분 · 그랜드하우스 웨딩홀 7층 엘리나 홀',
-    image: 'https://ch0rong.github.io/wedding/assets/images/image1.jpg',
+    image: 'https://ch0rong.github.io/wedding/assets/images/image2.jpg?v=202612031501',
   },
 
   // 페이지 맨 아래 문구
@@ -116,8 +116,8 @@ export const CONFIG = {
   // 배경음악: 들어올 때마다 이 중 하나를 무작위로 재생. 우측 상단 ♪ 버튼에서 직접 고를 수도 있음
   music: {
     tracks: [
-      { title: '음악 1', src: 'assets/music/bgm.mp3?v=202612031455' },
-      { title: '음악 2', src: 'assets/music/bgm2.mp3?v=202612031455' },
+      { title: '음악 1', src: 'assets/music/bgm.mp3?v=202612031501' },
+      { title: '음악 2', src: 'assets/music/bgm2.mp3?v=202612031501' },
     ],
     volume: 0.4,
   },

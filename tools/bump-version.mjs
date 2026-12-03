@@ -31,12 +31,16 @@ for (const file of jsFiles(join(root, 'js'))) {
   rewrite(file, IMPORT, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
 }
 
-// 2) index.html의 진입 스크립트와 스타일시트
+// 2) index.html의 진입 스크립트, 스타일시트, og:image
 const ASSET = /((?:src|href)=")((?:js\/app\.js)|(?:css\/style\.css))(\?v=[^"]*)?(")/g;
 rewrite(join(root, 'index.html'), ASSET, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
+const OG_IMAGE = /(property="og:image"\s+content="[^"?]+)(\?v=[^"]*)?(")/g;
+rewrite(join(root, 'index.html'), OG_IMAGE, (_, a, __, b) => `${a}?v=${version}${b}`);
 
-// 3) config.js의 배경음악 파일
+// 3) config.js의 배경음악 및 공유 이미지
 const MUSIC = /(['"])(assets\/music\/[^'"?]+\.mp3)(\?v=[^'"]*)?(['"])/g;
 rewrite(join(root, 'js', 'config.js'), MUSIC, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
+const SHARE_IMAGE = /(image:\s*['"])(https?:\/\/[^'"?]+)(\?v=[^'"]*)?(['"])/g;
+rewrite(join(root, 'js', 'config.js'), SHARE_IMAGE, (_, a, url, __, b) => `${a}${url}?v=${version}${b}`);
 
 console.log(`version → ${version}`);
