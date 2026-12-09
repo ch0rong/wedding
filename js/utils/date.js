@@ -1,5 +1,5 @@
-import { CONFIG } from '../config.js?v=202612031501';
-import { pad2 } from './dom.js?v=202612031501';
+import { CONFIG } from '../config.js?v=202612091210';
+import { pad2 } from './dom.js?v=202612091210';
 
 export const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
 export const WEEKDAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];

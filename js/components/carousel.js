@@ -1,4 +1,4 @@
-import { attachSwipe } from '../utils/swipe.js?v=202612031501';
+import { attachSwipe } from '../utils/swipe.js?v=202612091210';
 
 /**
  * 좌우 스와이프 캐러셀. 사진첩 슬라이더와 라이트박스가 같이 쓴다.
