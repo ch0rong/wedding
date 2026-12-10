@@ -37,7 +37,9 @@ rewrite(join(root, 'index.html'), ASSET, (_, a, path, __, b) => `${a}${path}?v=$
 const OG_IMAGE = /(property="og:image"\s+content="[^"?]+)(\?v=[^"]*)?(")/g;
 rewrite(join(root, 'index.html'), OG_IMAGE, (_, a, __, b) => `${a}?v=${version}${b}`);
 
-// 3) config.js의 배경음악 및 공유 이미지
+// 3) config.js의 사진, 배경음악 및 공유 이미지
+const IMAGE = /(['"])(assets\/images\/[^'"?]+\.(?:jpg|jpeg|png|webp))(\?v=[^'"]*)?(['"])/gi;
+rewrite(join(root, 'js', 'config.js'), IMAGE, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
 const MUSIC = /(['"])(assets\/music\/[^'"?]+\.mp3)(\?v=[^'"]*)?(['"])/g;
 rewrite(join(root, 'js', 'config.js'), MUSIC, (_, a, path, __, b) => `${a}${path}?v=${version}${b}`);
 const SHARE_IMAGE = /(image:\s*['"])(https?:\/\/[^'"?]+)(\?v=[^'"]*)?(['"])/g;
