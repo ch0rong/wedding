@@ -1,7 +1,7 @@
-import { CONFIG } from '../config.js?v=202612101417';
-import { escapeHtml } from '../utils/dom.js?v=202612101417';
-import { createCarousel } from './carousel.js?v=202612101417';
-import { openLightbox } from './lightbox.js?v=202612101417';
+import { CONFIG } from '../config.js?v=202612101427';
+import { escapeHtml } from '../utils/dom.js?v=202612101427';
+import { createCarousel } from './carousel.js?v=202612101427';
+import { openLightbox } from './lightbox.js?v=202612101427';
 
 const ARROW_LEFT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const ARROW_RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
