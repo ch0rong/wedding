@@ -1,5 +1,5 @@
-import { getAccounts, isAccountsDemo } from '../api/accounts.js?v=202612101427';
-import { copyText, escapeHtml } from '../utils/dom.js?v=202612101427';
+import { getAccounts, isAccountsDemo } from '../api/accounts.js?v=202612101433';
+import { copyText, escapeHtml } from '../utils/dom.js?v=202612101433';
 
 const GROUPS = [
   { key: 'groom', label: '신랑측 계좌번호' },

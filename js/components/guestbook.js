@@ -1,6 +1,6 @@
-import { guestbookApi as api, isGuestbookDemo } from '../api/guestbook.js?v=202612101427';
-import { escapeHtml, formatDateTime, toast } from '../utils/dom.js?v=202612101427';
-import { openModal } from '../utils/modal.js?v=202612101427';
+import { guestbookApi as api, isGuestbookDemo } from '../api/guestbook.js?v=202612101433';
+import { escapeHtml, formatDateTime, toast } from '../utils/dom.js?v=202612101433';
+import { openModal } from '../utils/modal.js?v=202612101433';
 
 const PAGE_SIZE = 5;
 // gas/Code.gs의 LIMITS와 같게 유지

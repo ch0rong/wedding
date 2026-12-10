@@ -1,13 +1,13 @@
-import { CONFIG } from './config.js?v=202612101427';
-import { initMusic } from './components/music.js?v=202612101427';
-import { initHero } from './components/hero.js?v=202612101427';
-import { initGreeting } from './components/greeting.js?v=202612101427';
-import { initCalendar } from './components/calendar.js?v=202612101427';
-import { initMap } from './components/map.js?v=202612101427';
-import { initGallery } from './components/gallery.js?v=202612101427';
-import { initAccount } from './components/account.js?v=202612101427';
-import { initGuestbook } from './components/guestbook.js?v=202612101427';
-import { initFooter } from './components/footer.js?v=202612101427';
+import { CONFIG } from './config.js?v=202612101433';
+import { initMusic } from './components/music.js?v=202612101433';
+import { initHero } from './components/hero.js?v=202612101433';
+import { initGreeting } from './components/greeting.js?v=202612101433';
+import { initCalendar } from './components/calendar.js?v=202612101433';
+import { initMap } from './components/map.js?v=202612101433';
+import { initGallery } from './components/gallery.js?v=202612101433';
+import { initAccount } from './components/account.js?v=202612101433';
+import { initGuestbook } from './components/guestbook.js?v=202612101433';
+import { initFooter } from './components/footer.js?v=202612101433';
 
 /**
  * 섹션 id → 초기화 함수. 위에서부터 스크롤 순서대로.
